@@ -18,6 +18,7 @@ https://iamgintonyc.github.io/kristina-site/ — черновая версия �
 | Тексты разделов | `src/template.html` |
 | Цвета, шрифты, вёрстка | `assets/styles.css` |
 | Файлы фотографий | папка `media/` |
+| Фактуры бумаги и бархата | `assets/textures/`, генератор `tools/textures.py` |
 
 `index.html` создаётся автоматически — руками его не правьте.
 
