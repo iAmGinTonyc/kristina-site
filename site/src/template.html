@@ -1,0 +1,339 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Адаптированное наращивание ресниц в Санкт-Петербурге | Кристина Штепина</title>
+<meta name="description" content="Индивидуальное оформление верхних и нижних ресниц с учётом вашей внешности. Приватный кабинет на Парнасе. Услуги, стоимость и онлайн-запись">
+{{head_extra}}
+<meta name="theme-color" content="#F3ECE2">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='16' fill='%23531B24'/%3E%3Cpath d='M7 14q9 9 18 0M10 17.5l-2 3.5M16 19v4.5M22 17.5l2 3.5' fill='none' stroke='%23F3ECE2' stroke-width='1.6' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500&family=Playfair:ital,opsz,wght@0,5..1200,300..600;1,5..1200,300..600&display=swap">
+<link rel="stylesheet" href="assets/styles.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body class="{{body_class}}">
+<a class="skip" href="#main">Перейти к содержанию</a>
+
+<header class="header" data-header>
+  <div class="header__in">
+    <a class="brand" href="#top">
+      <span class="brand__name">Кристина <i>Штепина</i></span>
+      <span class="brand__role">Premium-стилист взгляда</span>
+    </a>
+    <nav class="nav" aria-label="Разделы сайта">
+      <a href="#method">Подход</a>
+      <a href="#portfolio">Работы</a>
+      <a href="#about">Обо мне</a>
+      <a href="#visit">Визит</a>
+      <a href="#prices">Услуги</a>
+      <a href="#faq">Вопросы</a>
+      <a href="#contact">Контакты</a>
+    </nav>
+    {{btn_header}}
+    <button class="burger" type="button" data-menu-open aria-haspopup="dialog">
+      <span>Меню</span>
+      <svg viewBox="0 0 28 14" aria-hidden="true"><path d="M1 3h26M7 11h20"/></svg>
+    </button>
+  </div>
+</header>
+
+<dialog class="menu" data-menu aria-label="Содержание">
+  <div class="menu__top">
+    <span class="menu__title"><i>Содержание</i></span>
+    <button type="button" class="menu__close" data-menu-close>Закрыть</button>
+  </div>
+  <nav class="menu__list">
+    <a href="#method">Подход</a>
+    <a href="#portfolio">Работы</a>
+    <a href="#complex">Комплексное оформление</a>
+    <a href="#about">Обо мне</a>
+    <a href="#visit">Ваш визит</a>
+    <a href="#prices">Услуги и стоимость</a>
+    <a href="#faq">Вопросы</a>
+    <a href="#contact">Контакты</a>
+  </nav>
+  {{btn_menu}}
+</dialog>
+
+<main id="main">
+
+<!-- 01 · ПЕРВЫЙ ЭКРАН -->
+<section class="hero" id="top">
+  <div class="hero__copy">
+    <p class="place">Санкт-Петербург <span aria-hidden="true">·</span> Парнас</p>
+    <h1 class="hero__title">
+      <span class="l1">Красота,</span>
+      <em class="l2">в которой вы</em>
+      <span class="l3">узнаёте себя</span>
+    </h1>
+    <div class="hero__lead">
+      <p>Адаптированное наращивание ресниц с учётом анатомии, стилистики вашей внешности и индивидуальных пожеланий.</p>
+      <div class="actions" data-primary-cta>{{btn_hero}}</div>
+    </div>
+  </div>
+
+  <div class="hero__art">
+    <div class="velvet hero__shape" aria-hidden="true"></div>
+    {{slot:hero:hero__photo}}
+    {{slot:hero_detail:hero__detail}}
+    <div class="ticket">
+      <span class="ticket__name">Кристина Штепина</span>
+      <span class="ticket__role"><i>Premium-стилист взгляда</i></span>
+    </div>
+  </div>
+</section>
+
+<!-- 02 · ПОДХОД -->
+<section class="method section" id="method" aria-labelledby="method-title">
+  <div class="method__head">
+    <h2 id="method-title" class="h2">Адаптированное наращивание&nbsp;— <em>индивидуальный дизайн взгляда</em></h2>
+  </div>
+  <p class="method__intro">В основе моего подхода — комплексное восприятие вашей внешности.</p>
+  <div class="method__text prose">
+    <p>При моделировании я учитываю не только анатомию глаз и особенности натуральных ресниц, но и пропорции лица, цвет волос, привычный макияж, стиль одежды и ваши эстетические предпочтения.</p>
+  </div>
+
+  <figure class="plate" data-plate>
+    <figcaption class="plate__caption"><i>Что складывается в ваш дизайн</i></figcaption>
+    <div class="plate__stage">
+      <svg class="plate__leads draw" viewBox="0 0 1000 520" preserveAspectRatio="none" aria-hidden="true">
+        <path data-lead="anatomy" d="M215 78 H300 L372 232"/>
+        <path data-lead="lashes"  d="M215 215 H285 L392 172"/>
+        <path data-lead="proportions" d="M215 352 H290 L333 300"/>
+        <path data-lead="hair"    d="M215 462 H275 L288 410"/>
+        <path data-lead="makeup"  d="M785 105 H715 L590 195"/>
+        <path data-lead="style"   d="M785 270 H735 L690 395"/>
+        <path data-lead="taste"   d="M785 430 H700 L560 318"/>
+      </svg>
+      <div class="plate__eye">{{eye_plate}}</div>
+      <ul class="plate__factors">
+        <li style="--x:0%;--y:15%"><button type="button" data-factor="anatomy">Анатомия глаз</button></li>
+        <li style="--x:0%;--y:41.3%"><button type="button" data-factor="lashes">Натуральные ресницы</button></li>
+        <li style="--x:0%;--y:67.7%"><button type="button" data-factor="proportions">Пропорции лица</button></li>
+        <li style="--x:0%;--y:88.8%"><button type="button" data-factor="hair">Цвет волос</button></li>
+        <li class="r" style="--x:0%;--y:20.2%"><button type="button" data-factor="makeup">Привычный макияж</button></li>
+        <li class="r" style="--x:0%;--y:51.9%"><button type="button" data-factor="style">Стиль одежды</button></li>
+        <li class="r" style="--x:0%;--y:82.7%"><button type="button" data-factor="taste">Эстетические предпочтения</button></li>
+      </ul>
+    </div>
+  </figure>
+
+  <div class="method__after">
+    {{slot:method:method__photo}}
+    <div class="method__tail prose">
+      <p class="pull">Адаптированное наращивание не ограничивается исключительно натуральными эффектами. Оно может быть <em>как деликатным, так и ярким</em> — в зависимости от ваших пожеланий и анатомических особенностей.</p>
+      <p>Моя задача — найти решение, в котором ваше представление о красоте сочетается с эстетикой, комфортом и бережным отношением к натуральным ресницам.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 03 · ПОРТФОЛИО -->
+{{portfolio_section}}
+
+<!-- 04 · КОМПЛЕКСНОЕ ОФОРМЛЕНИЕ -->
+<section class="complex velvet" id="complex" aria-labelledby="complex-title">
+  <div class="complex__in">
+    <div class="complex__head">
+      <h2 id="complex-title" class="h2">Выразительность <em>без перегруза</em></h2>
+      <p>Комплексное оформление верхних и нижних ресниц расширяет возможности индивидуального моделирования взгляда.</p>
+    </div>
+
+    <figure class="accent" data-accent="both">
+      <div class="switch" role="group" aria-label="Вариант схемы">
+        <button type="button" data-mode="upper" aria-pressed="false">Верхние</button>
+        <button type="button" data-mode="both" aria-pressed="true">Верхние <i>и нижние</i></button>
+      </div>
+      {{eye_accent}}
+      <figcaption>Схема распределения акцентов, а не изображение результата</figcaption>
+    </figure>
+
+    <div class="complex__text">
+      <p class="lead-in"><i>Грамотное распределение акцентов позволяет:</i></p>
+      <ul class="lashlist">
+        <li>одновременно вытянуть форму глаз и раскрыть взгляд;</li>
+        <li>визуально увеличить глаза;</li>
+        <li>сбалансировать пропорции лица;</li>
+        <li>добавить выразительности, сохраняя лёгкость верхнего наращивания.</li>
+      </ul>
+      <p>Оформление нижних ресниц становится завершающим штрихом, создавая эффект полноценного макияжа глаз.</p>
+      <p>Степень выразительности подбирается индивидуально — от едва заметного акцента до более яркого оформления.</p>
+    </div>
+
+    {{complex_pair}}
+  </div>
+</section>
+
+<!-- 05 · ОБО МНЕ -->
+<section class="about section" id="about" aria-labelledby="about-title">
+  <div class="about__art">
+    <div class="about__shape" aria-hidden="true"></div>
+    {{slot:about:about__photo}}
+    {{slot:about_detail:about__detail}}
+  </div>
+  <div class="about__body">
+    <h2 id="about-title" class="h2">Знакомство <em>со стилистом</em></h2>
+    <div class="prose">
+      <p>Уже 10 лет я работаю с эстетикой взгляда. В своей профессии я особенно ценю возможность создавать красивое и одновременно полезное, объединяя эстетику, мастерство и заботу о человеке.</p>
+      <p>Медицинское образование сформировало мой подход к работе. Понимание анатомии, физиологии и химических процессов позволяет мне осознанно подходить к технологии наращивания.</p>
+      <p class="pull"><em>Здоровье — одна из моих фундаментальных ценностей,</em> которой я руководствуюсь и в профессиональной деятельности.</p>
+      <p>Сегодня я развиваюсь в направлении стилистики взгляда, объединяя многолетний практический опыт с современными знаниями об анатомическом и эстетическом моделировании.</p>
+      <p>В отношениях с гостями я ценю взаимное доверие, открытость и уважение к индивидуальности.</p>
+    </div>
+  </div>
+  <ul class="accents">
+    <li>
+      <svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30"/><path class="strong" d="M32 2a30 30 0 1 1-29 22"/><path d="M32 12v20l13 8"/></svg>
+      <span>10 лет <i>профессионального опыта</i></span>
+    </li>
+    <li>
+      <svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30"/><path class="strong" d="M12 32q20-22 40 0q-20 22-40 0z"/><circle cx="32" cy="32" r="7"/></svg>
+      <span>Медицинское <i>образование</i></span>
+    </li>
+    <li>
+      <svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30"/><path class="strong" d="M14 28q18 16 36 0"/><path d="M18 32l-5 7M25 35.5l-3 9M32 37v10M39 35.5l3 9M46 32l5 7"/></svg>
+      <span>{{accent_third}}</span>
+    </li>
+  </ul>
+</section>
+
+<!-- ПОЛНОФОРМАТНАЯ ПАУЗА -->
+<section class="band velvet" aria-label="Философия">
+  {{slot:band:band__photo}}
+  <blockquote class="band__quote">
+    <p>Мне близка философия красоты, в которой <em>уход за собой</em> становится естественной частью жизни.</p>
+  </blockquote>
+</section>
+
+<!-- 06 · ВАШ ВИЗИТ -->
+<section class="visit section" id="visit" aria-labelledby="visit-title">
+  <h2 id="visit-title" class="h2">Ваш <em>визит</em></h2>
+  <div class="route">
+    <svg class="route__line draw" viewBox="0 0 1200 160" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0 60 C60 60 100 30 200 30 C330 30 430 130 600 130 C760 130 860 60 1000 60 C1090 60 1140 100 1200 100"/>
+    </svg>
+    <ol class="stages">
+      <li class="stage stage--1">
+        <span class="stage__node" aria-hidden="true"><i>I</i></span>
+        <h3>Персональная <i>консультация</i></h3>
+        {{slot:visit_1:stage__photo}}
+        <p>Мы начинаем со знакомства с вашей внешностью, пожеланиями и привычками. Обсуждаем ваш повседневный макияж, предыдущий опыт наращивания и то, какое впечатление вы хотели бы создать.</p>
+        <p>Вам не нужно разбираться в изгибах, длинах и объёмах ресниц — подбор подходящего моделирования является моей профессиональной задачей.</p>
+      </li>
+      <li class="stage stage--2">
+        <span class="stage__node" aria-hidden="true"><i>II</i></span>
+        <h3>Время <i>для себя</i></h3>
+        {{slot:visit_2:stage__photo}}
+        <p>Я принимаю в приватном кабинете, где всё внимание уделено исключительно вам.</p>
+        <p>Профессиональная кушетка, подушка с эффектом памяти, дополнительные подушки и мягкие пледы позволяют комфортно расположиться на время процедуры.</p>
+        <p>Вы можете отдохнуть, поспать, послушать любимый подкаст в наушниках или просто побыть в тишине.</p>
+      </li>
+      <li class="stage stage--3">
+        <span class="stage__node" aria-hidden="true"><i>III</i></span>
+        <h3>Забота <i>после процедуры</i></h3>
+        {{slot:visit_3:stage__photo}}
+        <p>В завершение визита мы оцениваем эстетический результат и ваши ощущения. Я даю персональные рекомендации по уходу за ресницами и подбираю оптимальный формат следующего визита.</p>
+        <p>Я остаюсь на связи и после нашей встречи. Вы всегда можете обратиться ко мне с любыми вопросами, касающимися наращивания, ухода или ваших ощущений.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- 07 · УСЛУГИ И СТОИМОСТЬ -->
+<section class="prices section" id="prices" aria-labelledby="prices-title">
+  <h2 id="prices-title" class="h2">Услуги <em>и стоимость</em></h2>
+
+  <div class="prices__grid">
+    <div class="flagship velvet">
+      {{flagship}}
+    </div>
+
+    <div class="menu-card">
+      <ul class="rows">{{price_main}}</ul>
+      <p class="fine">Снятие предыдущего наращивания входит в стоимость нового.</p>
+
+      <h3 class="h3">Поддержание <i>результата</i></h3>
+      <p>Для сохранения эстетики взгляда между визитами предусмотрена коррекция — обновление наращивания без его полного снятия.</p>
+      <ul class="rows">{{price_corrections}}</ul>
+
+      <figure class="wear" aria-label="Интервалы между визитами: коррекция через четыре недели, полное обновление примерно через пять недель">
+        <div class="wear__line" aria-hidden="true">
+          <span class="wear__fade"></span>
+          <span class="wear__tick" style="--at:0"></span>
+          <span class="wear__tick" style="--at:.2"></span>
+          <span class="wear__tick" style="--at:.4"></span>
+          <span class="wear__tick" style="--at:.6"></span>
+          <span class="wear__tick is-key" style="--at:.8"></span>
+          <span class="wear__tick is-key" style="--at:1"></span>
+        </div>
+        <div class="wear__labels" aria-hidden="true">
+          <span class="a">визит</span>
+          <span class="b"><i>4 недели</i><br>коррекция</span>
+          <span class="c"><i>≈ 5 недель</i><br>полное обновление</span>
+        </div>
+      </figure>
+
+      <div class="actions">{{btn_prices}}</div>
+    </div>
+  </div>
+</section>
+
+<!-- 08 · ОТЗЫВЫ -->
+{{reviews_section}}
+
+<!-- 09 · ВОПРОСЫ -->
+<section class="faq section" id="faq" aria-labelledby="faq-title">
+  <div class="faq__head">
+    <h2 id="faq-title" class="h2">Часто задаваемые <em>вопросы</em></h2>
+  </div>
+  <div class="faq__list">{{faq}}</div>
+</section>
+
+<!-- 10 · КОНТАКТЫ -->
+<section class="contact velvet" id="contact" aria-labelledby="contact-title">
+  <div class="contact__in">
+    <div class="contact__text">
+      <h2 id="contact-title" class="h2">До <em>встречи</em></h2>
+      <p>Принимаю в приватном кабинете по предварительной записи.</p>
+      <p>Вы можете самостоятельно выбрать удобное время визита через онлайн-запись или связаться со мной в Telegram.</p>
+      <div class="actions">{{btn_contact}}{{btn_telegram}}</div>
+    </div>
+
+    <address class="card">
+      <span class="card__name">Кристина Штепина</span>
+      <span class="card__role"><i>Premium-стилист взгляда</i></span>
+      <span class="card__rule" aria-hidden="true"></span>
+      <span>Санкт-Петербург, метро&nbsp;Парнас<br>Толубеевский проезд, д.&nbsp;8, корп.&nbsp;2, стр.&nbsp;1<br>Апарт-отель START</span>
+    </address>
+
+    <div class="map" data-map="{{map_widget}}">
+      <svg viewBox="0 0 600 340" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <g class="map__rings"><circle cx="300" cy="170" r="42"/><circle cx="300" cy="170" r="88"/><circle cx="300" cy="170" r="146"/><circle cx="300" cy="170" r="218"/><circle cx="300" cy="170" r="304"/></g>
+      </svg>
+      <div class="map__ui">
+        <button type="button" class="btn btn--light" data-map-load>Показать карту</button>
+        <a class="textlink" href="{{map_link}}" target="_blank" rel="noopener">Открыть в Яндекс.Картах</a>
+        {{route_link}}
+      </div>
+    </div>
+  </div>
+  <footer class="footer">
+    <span>Кристина <i>Штепина</i></span>
+    <a class="textlink" href="#top">Наверх</a>
+  </footer>
+</section>
+
+</main>
+
+{{mobile_bar}}
+
+<dialog class="viewer" data-viewer aria-label="Просмотр работы">
+  <button type="button" class="viewer__close" data-viewer-close>Закрыть</button>
+  <div data-viewer-body></div>
+</dialog>
+{{draft_dialog}}
+<script src="assets/script.js" defer></script>
+</body>
+</html>
